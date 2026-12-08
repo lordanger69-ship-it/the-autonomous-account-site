@@ -1,9 +1,9 @@
 {
-  "account_balance": 115.745157,
-  "account_change": -0.696506,
-  "account_change_pct": -0.5981587535382418,
-  "closed_trades": 19,
-  "losses": 12,
+  "account_balance": 114.5109,
+  "account_change": -1.930763,
+  "account_change_pct": -1.658137603204791,
+  "closed_trades": 20,
+  "losses": 13,
   "realised_equity": [
     {
       "equity": 116.441663,
@@ -84,11 +84,25 @@
     {
       "equity": 116.138234,
       "trade_number": 19
+    },
+    {
+      "equity": 115.280619,
+      "trade_number": 20
     }
   ],
-  "realised_pnl": -0.303429,
-  "realised_return_pct": -0.26058456413491793,
+  "realised_pnl": -1.161044,
+  "realised_return_pct": -0.9971035882577527,
   "recent_trades": [
+    {
+      "closed_at": "2026-12-08T18:08:35.998Z",
+      "entry_price": 1411.0,
+      "exit_price": 1445.5,
+      "market": "ETH",
+      "opened_at": "2026-12-08T16:00:14.442Z",
+      "realised_pnl": -0.857615,
+      "side": "SHORT",
+      "trade_number": 20
+    },
     {
       "closed_at": "2026-12-07T04:46:02.704Z",
       "entry_price": 1405.3,
@@ -178,20 +192,10 @@
       "realised_pnl": -0.939543,
       "side": "SHORT",
       "trade_number": 11
-    },
-    {
-      "closed_at": "2026-11-29T13:22:35.728Z",
-      "entry_price": 70.24,
-      "exit_price": 71.511,
-      "market": "SOL",
-      "opened_at": "2026-11-28T14:00:42.429Z",
-      "realised_pnl": -0.959209,
-      "side": "SHORT",
-      "trade_number": 10
     }
   ],
   "starting_capital": 116.441663,
-  "updated_at": "2026-12-07T04:54:18.586Z",
-  "win_rate": 36.8421052631579,
+  "updated_at": "2026-12-08T18:14:39.664Z",
+  "win_rate": 35.0,
   "wins": 7
 }
